@@ -1,0 +1,40 @@
+{
+  "close_context": false,
+  "context_id": null,
+  "fake_run": false,
+  "leakage_instrumentation": {
+    "enabled": false,
+    "final_qubit_scope": "active",
+    "post_xslow": false,
+    "pre_xslow": false,
+    "qubit_scope": "active"
+  },
+  "mode": "batch",
+  "name": "Boston high-stat xslow lattice LS5",
+  "options": {
+    "execution": {
+      "rep_delay": 0.001
+    },
+    "experimental": {
+      "execution_path": "gen3-turbo",
+      "extra_gates": {
+        "xslow": "XGate"
+      }
+    }
+  },
+  "repeats": 1,
+  "run_id": "run_20260717_xslow_high_stat_lattice_001",
+  "selection": {
+    "custom_ids": null,
+    "distances": null,
+    "experiments": [
+      "xslow_high_stat_lattice"
+    ],
+    "kinds": null,
+    "pass_managers": null,
+    "shapes": null,
+    "starts": null,
+    "variants": null
+  },
+  "shots": 4096
+}

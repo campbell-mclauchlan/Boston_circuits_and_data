@@ -1,0 +1,5 @@
+input_state,teleported_basis,expected_sign,start,repeat,prep_rounds,lattice_rounds,post_rounds,initial_filter,logical_gap_threshold,logical_gap_method,filter_decoder,shots,accepted,yield_rate,yield_pct,logical_errors,logical_error_rate,logical_error_se,success_rate,success_se
+0,Z,1,28+87,"1,5,1",1,5,1,none,0.0,correlated_forced_sector_gap,CorrelatedPyMatching(forced_sector_gap),61440,61440,1.0,100.0,15583,0.25362955729166664,0.0017553007747650963,0.7463704427083333,0.0017553007747650967
+1,Z,-1,28+87,"1,5,1",1,5,1,none,0.0,correlated_forced_sector_gap,CorrelatedPyMatching(forced_sector_gap),61440,61440,1.0,100.0,15480,0.251953125,0.0017514537665232455,0.748046875,0.0017514537665232455
++,X,1,28+87,"1,5,1",1,5,1,none,0.0,correlated_forced_sector_gap,CorrelatedPyMatching(forced_sector_gap),61440,61440,1.0,100.0,9326,0.15179036458333334,0.0014475984164052224,0.8482096354166666,0.0014475984164052226
+-,X,-1,28+87,"1,5,1",1,5,1,none,0.0,correlated_forced_sector_gap,CorrelatedPyMatching(forced_sector_gap),61440,61440,1.0,100.0,9724,0.15826822916666666,0.0014725095765989727,0.8417317708333334,0.0014725095765989727

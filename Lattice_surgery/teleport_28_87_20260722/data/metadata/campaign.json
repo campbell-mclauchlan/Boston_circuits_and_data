@@ -1,0 +1,74 @@
+{
+  "backend_name": "ibm_boston",
+  "date": "20260722_teleport_28_87_highstat",
+  "description": "High-stat standard d=3 vertical XX-surgery logical-teleportation campaign at 28+87. Source states are |0>, |1>, |+>, and |->; destination starts in |0>. The only repeat used is [1, 5, 1], submitted as 15 repeated 4096-shot jobs in a closing Batch.",
+  "existing_output": "resume",
+  "experiments": [
+    {
+      "all_measurements": true,
+      "allow_initial_dummy_measurements": false,
+      "alt_dynamic_init": false,
+      "bases": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "express_idle": true,
+      "flips": [
+        false,
+        true
+      ],
+      "hybrid_detectors": false,
+      "include_paired_memory_flips": false,
+      "kind": "teleport",
+      "lattice_basis_labels": null,
+      "name": "vertical_teleport",
+      "placements": [],
+      "reset_measurements": false,
+      "reverse_stabilizers": false,
+      "rounds": null,
+      "source": "generated",
+      "use_mcm": true,
+      "variants": [
+        "standard"
+      ]
+    }
+  ],
+  "noise": {
+    "parameters": {
+      "casual_idle": 0.0005,
+      "classical_measurement_noise": 0.01,
+      "final_measurement_noise": 0.01,
+      "idle_noise": 0.01,
+      "post_measurement_noise": 0.01,
+      "pre_measurement_noise": 0.01,
+      "reset_noise": 0.02,
+      "single_qubit_noise": 0.0005,
+      "two_qubit_noise": 0.003
+    },
+    "type": "NoiseModel"
+  },
+  "output_root": "circuits/qiskitCircuitsv2",
+  "pass_managers": [
+    {
+      "layout_method": "trivial",
+      "mode": "threshold",
+      "name": "XY4",
+      "optimization_level": 2,
+      "seed_transpiler": 12345,
+      "sequence": "XY4",
+      "threshold": 300
+    }
+  ],
+  "qiskit_qubits": 156,
+  "rounds": [
+    1
+  ],
+  "validation": {
+    "expected_distance": null,
+    "level": "stim"
+  }
+}

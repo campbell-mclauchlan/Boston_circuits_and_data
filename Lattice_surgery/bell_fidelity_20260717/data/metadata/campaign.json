@@ -1,0 +1,285 @@
+{
+  "backend_name": "ibm_boston",
+  "date": "20260717_xslow_high_stat_lattice",
+  "description": "High-stat Boston lattice-surgery campaign with interpreted readout only. Each submitted circuit is wrapped in xslow/x pre-checks and xslow post-checks with three hard measurement layers. The shot budget is focused on LS=5 for standard d=3 patches at 47+108 and 28+87, bacon-dynamic d=3 at 47+108, and dynamic 4x3 at 47+108.",
+  "existing_output": "resume",
+  "experiments": [
+    {
+      "all_measurements": true,
+      "allow_initial_dummy_measurements": false,
+      "alt_dynamic_init": false,
+      "bases": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "express_idle": true,
+      "flips": [
+        false,
+        true
+      ],
+      "hybrid_detectors": false,
+      "include_paired_memory_flips": false,
+      "kind": "lattice",
+      "lattice_basis_labels": [
+        "ZZ->ZZ",
+        "ZZ->XX"
+      ],
+      "name": "xslow_lattice_standard_47_108_d3",
+      "placements": [
+        {
+          "distance": 3,
+          "entangle": true,
+          "even": false,
+          "label": null,
+          "orientation": "vertical",
+          "ragged_left": null,
+          "readout_observables": [],
+          "repeats": [
+            [
+              1,
+              5,
+              1
+            ]
+          ],
+          "seam_variant": null,
+          "shape": null,
+          "starts": [
+            [
+              47,
+              108
+            ]
+          ]
+        }
+      ],
+      "reset_measurements": false,
+      "reverse_stabilizers": false,
+      "rounds": null,
+      "source": "generated",
+      "use_mcm": true,
+      "variants": [
+        "standard"
+      ]
+    },
+    {
+      "all_measurements": true,
+      "allow_initial_dummy_measurements": false,
+      "alt_dynamic_init": false,
+      "bases": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "express_idle": true,
+      "flips": [
+        false,
+        true
+      ],
+      "hybrid_detectors": false,
+      "include_paired_memory_flips": false,
+      "kind": "lattice",
+      "lattice_basis_labels": [
+        "ZZ->ZZ",
+        "ZZ->XX"
+      ],
+      "name": "xslow_lattice_standard_28_87_d3",
+      "placements": [
+        {
+          "distance": 3,
+          "entangle": true,
+          "even": false,
+          "label": null,
+          "orientation": "vertical",
+          "ragged_left": null,
+          "readout_observables": [],
+          "repeats": [
+            [
+              1,
+              5,
+              1
+            ]
+          ],
+          "seam_variant": null,
+          "shape": null,
+          "starts": [
+            [
+              28,
+              87
+            ]
+          ]
+        }
+      ],
+      "reset_measurements": false,
+      "reverse_stabilizers": false,
+      "rounds": null,
+      "source": "generated",
+      "use_mcm": true,
+      "variants": [
+        "standard"
+      ]
+    },
+    {
+      "all_measurements": true,
+      "allow_initial_dummy_measurements": false,
+      "alt_dynamic_init": false,
+      "bases": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "express_idle": true,
+      "flips": [
+        false,
+        true
+      ],
+      "hybrid_detectors": false,
+      "include_paired_memory_flips": false,
+      "kind": "lattice",
+      "lattice_basis_labels": [
+        "ZZ->ZZ",
+        "ZZ->XX"
+      ],
+      "name": "xslow_lattice_bacon-dynamic_47_108_d3",
+      "placements": [
+        {
+          "distance": 3,
+          "entangle": true,
+          "even": false,
+          "label": null,
+          "orientation": "vertical",
+          "ragged_left": null,
+          "readout_observables": [],
+          "repeats": [
+            [
+              1,
+              5,
+              1
+            ]
+          ],
+          "seam_variant": null,
+          "shape": null,
+          "starts": [
+            [
+              47,
+              108
+            ]
+          ]
+        }
+      ],
+      "reset_measurements": false,
+      "reverse_stabilizers": false,
+      "rounds": null,
+      "source": "generated",
+      "use_mcm": true,
+      "variants": [
+        "bacon-dynamic"
+      ]
+    },
+    {
+      "all_measurements": true,
+      "allow_initial_dummy_measurements": false,
+      "alt_dynamic_init": false,
+      "bases": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "express_idle": true,
+      "flips": [
+        false,
+        true
+      ],
+      "hybrid_detectors": false,
+      "include_paired_memory_flips": false,
+      "kind": "lattice",
+      "lattice_basis_labels": [
+        "ZZ->ZZ",
+        "ZZ->XX"
+      ],
+      "name": "xslow_lattice_dynamic_47_108_4x3",
+      "placements": [
+        {
+          "distance": null,
+          "entangle": true,
+          "even": true,
+          "label": null,
+          "orientation": "vertical",
+          "ragged_left": false,
+          "readout_observables": [],
+          "repeats": [
+            [
+              1,
+              5,
+              1
+            ]
+          ],
+          "seam_variant": null,
+          "shape": [
+            4,
+            3
+          ],
+          "starts": [
+            [
+              47,
+              108
+            ]
+          ]
+        }
+      ],
+      "reset_measurements": false,
+      "reverse_stabilizers": false,
+      "rounds": null,
+      "source": "generated",
+      "use_mcm": true,
+      "variants": [
+        "dynamic"
+      ]
+    }
+  ],
+  "noise": {
+    "parameters": {
+      "casual_idle": 0.0005,
+      "classical_measurement_noise": 0.01,
+      "final_measurement_noise": 0.01,
+      "idle_noise": 0.01,
+      "post_measurement_noise": 0.01,
+      "pre_measurement_noise": 0.01,
+      "reset_noise": 0.02,
+      "single_qubit_noise": 0.0005,
+      "two_qubit_noise": 0.003
+    },
+    "type": "NoiseModel"
+  },
+  "output_root": "/Users/rhar9581/Dropbox/EasyTransfer/aicoding/EntangledHex/HH/stimLogicalQubitsSimulations/HeavyHex/circuits/qiskitCircuitsv2",
+  "pass_managers": [
+    {
+      "layout_method": "trivial",
+      "mode": "threshold",
+      "name": "XY4",
+      "optimization_level": 2,
+      "seed_transpiler": 12345,
+      "sequence": "XY4",
+      "threshold": 300
+    }
+  ],
+  "qiskit_qubits": 156,
+  "rounds": [
+    1
+  ],
+  "validation": {
+    "expected_distance": null,
+    "level": "stim"
+  }
+}

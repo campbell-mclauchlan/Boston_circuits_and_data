@@ -1,0 +1,14 @@
+# macOS / editor clutter
+.DS_Store
+__MACOSX/
+
+# Python and Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.matplotlib_cache/
+
+# outputs of the optional re-decoding steps (regenerated locally, not part of the published data)
+decoded_regenerated/
+Fig-16-code/data/decoded_per_shot_belief=*.pickle
+Fig-16-code/data/*.tmp

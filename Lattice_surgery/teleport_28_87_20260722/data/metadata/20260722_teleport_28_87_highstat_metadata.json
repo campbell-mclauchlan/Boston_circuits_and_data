@@ -1,0 +1,143 @@
+{
+  "anchor": 28,
+  "backend_name": "ibm_boston",
+  "campaign_date": "20260722_teleport_28_87_highstat",
+  "circuits": [
+    {
+      "dem_errors": 3219,
+      "destination_initial_state": "0",
+      "detectors": 163,
+      "distance": 3,
+      "experiment": "vertical_teleport",
+      "graphlike_distance": 3,
+      "index": 0,
+      "input_state": "0",
+      "lattice_rounds": 5,
+      "measurements": 262,
+      "observable_labels": [
+        "corrected_target"
+      ],
+      "observables": 1,
+      "orientation": "vertical",
+      "planned_job_repeats": 15,
+      "planned_total_shots_per_state": 61440,
+      "post_rounds": 1,
+      "prep_rounds": 1,
+      "repeat": [
+        1,
+        5,
+        1
+      ],
+      "shots_per_job": 4096,
+      "start_1": 28,
+      "start_2": 87,
+      "variant": "standard"
+    },
+    {
+      "dem_errors": 3219,
+      "destination_initial_state": "0",
+      "detectors": 163,
+      "distance": 3,
+      "experiment": "vertical_teleport",
+      "graphlike_distance": 3,
+      "index": 1,
+      "input_state": "1",
+      "lattice_rounds": 5,
+      "measurements": 262,
+      "observable_labels": [
+        "corrected_target"
+      ],
+      "observables": 1,
+      "orientation": "vertical",
+      "planned_job_repeats": 15,
+      "planned_total_shots_per_state": 61440,
+      "post_rounds": 1,
+      "prep_rounds": 1,
+      "repeat": [
+        1,
+        5,
+        1
+      ],
+      "shots_per_job": 4096,
+      "start_1": 28,
+      "start_2": 87,
+      "variant": "standard"
+    },
+    {
+      "dem_errors": 3155,
+      "destination_initial_state": "0",
+      "detectors": 163,
+      "distance": 3,
+      "experiment": "vertical_teleport",
+      "graphlike_distance": 3,
+      "index": 2,
+      "input_state": "+",
+      "lattice_rounds": 5,
+      "measurements": 262,
+      "observable_labels": [
+        "corrected_target"
+      ],
+      "observables": 1,
+      "orientation": "vertical",
+      "planned_job_repeats": 15,
+      "planned_total_shots_per_state": 61440,
+      "post_rounds": 1,
+      "prep_rounds": 1,
+      "repeat": [
+        1,
+        5,
+        1
+      ],
+      "shots_per_job": 4096,
+      "start_1": 28,
+      "start_2": 87,
+      "variant": "standard"
+    },
+    {
+      "dem_errors": 3155,
+      "destination_initial_state": "0",
+      "detectors": 163,
+      "distance": 3,
+      "experiment": "vertical_teleport",
+      "graphlike_distance": 3,
+      "index": 3,
+      "input_state": "-",
+      "lattice_rounds": 5,
+      "measurements": 262,
+      "observable_labels": [
+        "corrected_target"
+      ],
+      "observables": 1,
+      "orientation": "vertical",
+      "planned_job_repeats": 15,
+      "planned_total_shots_per_state": 61440,
+      "post_rounds": 1,
+      "prep_rounds": 1,
+      "repeat": [
+        1,
+        5,
+        1
+      ],
+      "shots_per_job": 4096,
+      "start_1": 28,
+      "start_2": 87,
+      "variant": "standard"
+    }
+  ],
+  "input_states": [
+    "0",
+    "1",
+    "+",
+    "-"
+  ],
+  "planned_job_repeats": 15,
+  "planned_total_shots_per_state": 61440,
+  "repeat": [
+    1,
+    5,
+    1
+  ],
+  "second_anchor": 87,
+  "shots_per_job": 4096,
+  "variant": "standard"
+}

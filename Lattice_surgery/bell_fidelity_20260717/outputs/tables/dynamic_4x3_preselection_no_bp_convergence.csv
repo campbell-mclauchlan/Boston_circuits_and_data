@@ -1,0 +1,5 @@
+Pre-selection,XX,ZZ,Fidelity lower bound,Mean yield (%)
+No pre-selection,0.650455,0.558006,0.604231,100.000000
+Clean state,0.768636,0.741742,0.755189,11.853790
+No leakage,0.739249,0.658270,0.698760,41.740227
+Clean state + no leakage,0.786529,0.745534,0.766032,10.339165

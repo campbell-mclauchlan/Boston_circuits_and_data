@@ -1,0 +1,21 @@
+# Package versions used to produce the memory and stability figures and decodes (Python 3.13).
+# These versions also run Fig-16-code/decode.ipynb and decode_helpers.py, and the lattice-surgery
+# plotting scripts and teleportation decode in Lattice_surgery/ (checked).
+#
+# --- figures ---
+numpy==2.2.6
+scipy==1.16.2
+pandas==2.3.3
+matplotlib==3.10.7
+seaborn==0.13.2
+jupyter
+# --- decoding; qiskit is needed to load the raw data ---
+qiskit==2.5.0
+stim>=1.15            # the memory decodes used the development build stim 1.16.dev1773248378
+pymatching==2.3.1
+beliefmatching==0.2.0
+#
+# The lattice-surgery analysis itself was run with the versions pinned in
+# Lattice_surgery/bell_fidelity_20260717/requirements.txt and
+# Lattice_surgery/teleport_28_87_20260722/requirements.txt
+# (numpy 2.4.6, pandas 3.0.3, matplotlib 3.10.9, stim 1.16.0, pymatching 2.4.0, qiskit 2.4.1).
