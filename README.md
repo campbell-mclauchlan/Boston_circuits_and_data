@@ -1,7 +1,11 @@
-# Data and figure code: *Robust Memory and Logic for Fault-Tolerant Quantum Computation on a 156-Qubit Heavy-Hex Superconducting Array*
+# Data and figure code: *Error-Corrected Memory and Logic on a Heavy-Hex Superconducting-Qubit Processor*
+
+C. K. McLauchlan, G. M. Nixon, J. M. Drouet, X. C. Kolesnikow, S.-H. Lee, J. Raftery, K. Siva,
+S. D. Bartlett, B. J. Brown and R. Harper, [arXiv:2610.11658](https://arxiv.org/abs/2610.11658) (2026).
 
 This repository holds the experimental data, decoded results and stim circuits behind the data figures
-of the paper. All experiments ran on the IBM Quantum processor `ibm_boston`.
+of the paper. All experiments ran on the IBM Quantum processor `ibm_boston`. If you use these data or
+this code, please cite the paper (see [Citation](#citation)).
 
 - **Memory and stability** (`regenerate_figures.ipynb`, `decode.py`, `data/`, `figures/`): the dynamic
   compass code with and without defective qubits excluded, measured between 2026-05-01 and
@@ -54,7 +58,7 @@ manuscript's `\includegraphics` name.
 | Figure | Output file (`figures/`) | Data |
 |---|---|---|
 | 2(a), 2(b) | `improvement_comparison_cutoff_0.9_June01_new_colours.pdf`, `State_averaged_survival_curves_comparison_cutoff_0.9_June01_new_colours.pdf` | `2026-06-01/memory_d7` |
-| 3 | `May02_dropout_vs_decoder_comparison_line_vertical.pdf` | `2026-05-02/memory_d7` |
+| 3 | `May02_dropout_vs_decoder_comparison_line_vertical_newcols.pdf` | `2026-05-02/memory_d7` |
 | 4(a), 4(b) | `patch_cdf_BeliefMatching_19_06_combined.pdf`, `d3_vs_d5_by_memory_BeliefMatching_19_06.pdf` | `2026-06-19/memory_patches_d5`, `2026-06-19/memory_d7` |
 | 6(a), 6(b) | `stability_cumulative_improvement_round_new_colours5_round30_cutoff_0p7.pdf`, `stability_cumulative_ler_vs_round_cutoff_0p7_new_colours.pdf` | `2026-06-01/stability_d5` |
 | 7 | `stability_soft_info_gain_round5_new_colours.pdf` | `2026-06-01/stability_d5` |
@@ -270,3 +274,36 @@ Computer Modern: CMU Serif if installed, otherwise matplotlib's bundled `cmr10`.
 The lattice-surgery packages list the versions used for their analysis in
 `Lattice_surgery/*/requirements.txt`. Their plotting scripts and the teleportation decode also run
 with the versions in the top-level `requirements.txt`.
+
+## Citation
+
+If you use these data or this code, please cite the paper:
+
+```bibtex
+@misc{McLauchlan2026ErrorCorrected,
+  title         = {Error-Corrected Memory and Logic on a Heavy-Hex Superconducting-Qubit Processor},
+  author        = {McLauchlan, Campbell K. and Nixon, Georgia M. and Drouet, Julien M. and
+                   Kolesnikow, Xanda C. and Lee, Seok-Hyung and Raftery, James and Siva, Karthik and
+                   Bartlett, Stephen D. and Brown, Benjamin J. and Harper, Robin},
+  year          = {2026},
+  eprint        = {2610.11658},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/2610.11658}
+}
+```
+
+and, to cite the repository itself:
+
+```bibtex
+@misc{McLauchlan2026BostonData,
+  title        = {Data and code for ``{Error-Corrected Memory and Logic on a Heavy-Hex Superconducting-Qubit Processor}''},
+  author       = {McLauchlan, Campbell K. and Nixon, Georgia M. and Drouet, Julien M. and
+                  Kolesnikow, Xanda C. and Lee, Seok-Hyung and Raftery, James and Siva, Karthik and
+                  Bartlett, Stephen D. and Brown, Benjamin J. and Harper, Robin},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/campbell-mclauchlan/Boston_circuits_and_data},
+  note         = {Experimental data, stim circuits and analysis code for arXiv:2610.11658}
+}
+```
