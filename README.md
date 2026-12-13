@@ -302,8 +302,7 @@ and, to cite the repository itself:
                   Kolesnikow, Xanda C. and Lee, Seok-Hyung and Raftery, James and Siva, Karthik and
                   Bartlett, Stephen D. and Brown, Benjamin J. and Harper, Robin},
   year         = {2026},
-  howpublished = {GitHub repository},
-  url          = {https://github.com/campbell-mclauchlan/Boston_circuits_and_data},
-  note         = {Experimental data, stim circuits and analysis code for arXiv:2610.11658}
+  howpublished = {\url{https://github.com/campbell-mclauchlan/Boston_circuits_and_data}},
+  url          = {https://github.com/campbell-mclauchlan/Boston_circuits_and_data}
 }
 ```
