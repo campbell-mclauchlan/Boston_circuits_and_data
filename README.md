@@ -43,9 +43,11 @@ Lattice_surgery/
     notebooks/, scripts/   decoding (raw results -> outputs/tables/) and plotting (tables/ -> figures)
     outputs/tables/        tables written by the decoding code
     outputs/figures/       the lattice-surgery figures
+additional_raw_data/       further raw device records not used in the figures (see Additional raw data)
 ```
 
-Cloning the repository downloads about 1.5 GB. No file is larger than 50 MB, so Git LFS is not needed.
+Cloning the repository downloads about 1.9 GB. Apart from the two 2026-04-24 files in
+`additional_raw_data/` (about 80 MB each), no file is larger than 50 MB. Git LFS is not needed.
 Run the memory/stability notebook from the top-level folder: `pip install -r requirements.txt`, then
 `jupyter lab regenerate_figures.ipynb`. For the lattice-surgery figures, see
 [Lattice surgery](#lattice-surgery-lattice_surgery) below. Every output name matches the
@@ -202,6 +204,21 @@ the raw IQ data and the classification of the IQ data into bits and leakage prob
 this repository. The reported-noise stability decode used the
 calibration snapshot `ibm_boston_calibrations_before_20260602_1500UTC.csv` (sha256 `e86a67c2...`,
 recorded in the CSVs), which is not included.
+
+## Additional raw data (`additional_raw_data/`)
+
+These are raw device records from `ibm_boston` that the figures and the decoded results above do
+not use. They are kept here so that the complete set of runs is archived. They are the same kind of
+file as `raw/*.pickle`: Python pickles of `qiskit.primitives.containers.BitArray`s, in qiskit's
+little-endian order. None of them has a matching circuit or decoded file in this repository.
+
+| Folder | Files | Contents |
+|---|---|---|
+| `2026-04-24_early_run/` | `DropoutBOSTON_20260424.pickle`, `NodropoutBOSTON_20260424.pickle` | An early 7x7 memory run with and without defect exclusion. Each file is a list of 116 `BitArray`s (4096 shots, 282 bits). This is not the 4 x 10 layout documented above. |
+| `2026-05-01/memory_d7/` | `Qiskit_ckts_d=7_*_fewer_rounds_results_1.pickle` (4 files) | Run 1 of the 2026-05-01 job (run 0 is in `data/2026-05-01/memory_d7/raw/`). Same layout as run 0: 40 `BitArray`s, 4096 shots. |
+| `2026-05-16_stability_run/` | `stability_results_0`, `stability_dropout_results_0`, `stability_full_measurement_pulse_results_0`, `stability_dropout_full_measurement_pulse_results_0` | An early stability run, with and without defect exclusion and with the standard or full measurement pulse. Each file holds 18 `BitArray`s (4096 shots). The date comes from the file timestamps. |
+| `2026-06-01/memory_d7/` | `Memory_dynamic_2_7_d7_q46_dropout.pickle`, `..._q85_dropout.pickle` | The q46-only and q85-only defect configurations of the 2026-06-01 7x7 memory job (no exclusion and both excluded are in `data/2026-06-01/memory_d7/raw/`). 4 repeats x 40 `BitArray`s, 2048 shots each. |
+| `2026-06-19/memory_d7/` | `Memory_dynamic_2_7_d7_q46_dropout.pickle`, `..._q85_dropout.pickle` | The same, for the 2026-06-19 job. |
 
 ## Leakage post-selection (`Fig-16-code/`)
 
